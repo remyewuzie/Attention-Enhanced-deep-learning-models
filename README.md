@@ -1,0 +1,1 @@
+During training over 150 epochs, the attention-enhanced deep learning framework was optimized using the Adam optimizer to minimize the loss function and facilitate efficient parameter learning. The CSTR dataset was divided using stratified sampling into training (80%) and validation (20%) subsets while preserving the proportional distribution of all 13 operating classes. 
